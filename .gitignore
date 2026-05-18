@@ -1,0 +1,11 @@
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+outputs/*.html
+
+# Fichiers de travail internes — pas du portfolio public
+CLAUDE.md
+TODO.md
+specs/
